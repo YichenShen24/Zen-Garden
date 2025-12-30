@@ -2,17 +2,17 @@ import { useState, useRef, useEffect } from 'react'
 
 const AMBIENT_TRACKS = [
   {
-    name: 'Forest Rain',
-    // Royalty-free ambient nature sounds
-    url: 'https://cdn.pixabay.com/download/audio/2022/03/10/audio_4dedf5bf94.mp3',
+    name: 'Zen Garden',
+    // Free ambient sounds from freesound.org / other sources
+    url: 'https://assets.mixkit.co/music/preview/mixkit-sleepy-cat-135.mp3',
   },
   {
-    name: 'Gentle Stream',
-    url: 'https://cdn.pixabay.com/download/audio/2021/09/06/audio_0917b94c25.mp3',
+    name: 'Meditation',
+    url: 'https://assets.mixkit.co/music/preview/mixkit-serene-view-443.mp3',
   },
   {
-    name: 'Night Garden',
-    url: 'https://cdn.pixabay.com/download/audio/2022/01/18/audio_d0c6ff1bab.mp3',
+    name: 'Peaceful',
+    url: 'https://assets.mixkit.co/music/preview/mixkit-feeling-happy-5.mp3',
   },
 ]
 
